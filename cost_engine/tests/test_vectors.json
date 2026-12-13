@@ -1,0 +1,1337 @@
+{
+ "maliyet": [
+  {
+   "ad": "egea_tampon_cizik_far",
+   "arac": {
+    "model": "Fiat Egea",
+    "yil": 2022,
+    "far_tipi": "halojen",
+    "boya": "metalik"
+   },
+   "kalemler": [
+    {
+     "parca": "on_tampon",
+     "tespitler": [
+      {
+       "sinif": "surface_damage",
+       "guven": 0.8,
+       "oran": 0.07,
+       "uzama": 6.0,
+       "doluluk": 0.3
+      }
+     ]
+    },
+    {
+     "parca": "on_far",
+     "taraf": "sol",
+     "tespitler": [
+      {
+       "sinif": "broken_light",
+       "guven": 0.9,
+       "oran": 0.3
+      }
+     ]
+    }
+   ],
+   "beklenen": {
+    "surum": "3.0",
+    "arac": {
+     "model": "Fiat Egea",
+     "fiyat_grubu": "yerli",
+     "yil": 2022,
+     "far_tipi": "halojen",
+     "boya": "metalik",
+     "parca_tercihi": "yan_sanayi",
+     "servis": "esnaf",
+     "rayic": null
+    },
+    "kalemler": [
+     {
+      "parca": "on_tampon",
+      "parca_ad": "Ön tampon",
+      "taraf": null,
+      "tespit_sayisi": 1,
+      "siniflar": [
+       "surface_damage"
+      ],
+      "belirleyici_sinif": "surface_damage",
+      "oran": 0.07,
+      "siddet": "orta",
+      "siddet_kaynagi": "model",
+      "alt_tip": "cizik",
+      "islem": "lokal_boya",
+      "islem_ad": "Lokal boya",
+      "alternatifler": [
+       "Panel boyama"
+      ],
+      "iscilik": null,
+      "parca_bedeli": null,
+      "boya": [
+       7000,
+       8400
+      ],
+      "toplam": [
+       7000,
+       8400
+      ],
+      "toplam_genis": [
+       4410,
+       11510
+      ],
+      "model_guvenilirligi": 0.26,
+      "fiyat_guveni": "aralik",
+      "fiyat_kaynagi": [],
+      "notlar": []
+     },
+     {
+      "parca": "on_far",
+      "parca_ad": "Ön far",
+      "taraf": "sol",
+      "tespit_sayisi": 1,
+      "siniflar": [
+       "broken_light"
+      ],
+      "belirleyici_sinif": "broken_light",
+      "oran": 0.3,
+      "siddet": "agir",
+      "siddet_kaynagi": "model",
+      "alt_tip": "yok",
+      "islem": "degisim",
+      "islem_ad": "Parça değişimi",
+      "alternatifler": [],
+      "iscilik": [
+       550,
+       1650
+      ],
+      "parca_bedeli": [
+       3350,
+       5200
+      ],
+      "boya": null,
+      "toplam": [
+       3900,
+       6850
+      ],
+      "toplam_genis": [
+       2910,
+       8590
+      ],
+      "model_guvenilirligi": 0.493,
+      "fiyat_guveni": "aralik",
+      "fiyat_kaynagi": [
+       "EKS 1.3: 2015-25 motorlu halojen tek far"
+      ],
+      "notlar": [
+       "Far/stop camının tek başına değişimi kaynaklarda doğrulanmadı; komple ünite değişimi varsayıldı."
+      ]
+     }
+    ],
+    "toplam_kdv_dahil": [
+     10900,
+     15250
+    ],
+    "toplam_genis_kdv_dahil": [
+     7320,
+     20100
+    ],
+    "bayraklar": [],
+    "uyarilar": [
+     "Bu bir ön değerlendirmedir; kesin tespit ruhsatlı sigorta eksperi tarafından yapılır.",
+     "Fotoğraftan görülemeyen hasarlar (tampon/panel arkası braketler, sensörler, şasi) söküm sonrası ortaya çıkabilir.",
+     "Şiddet eşikleri ve tamir yöntemi kuralları sezgiseldir; gerçek eksper verisiyle kalibre edilmemiştir."
+    ]
+   }
+  },
+  {
+   "ad": "golf_agir_on_yetkili_orijinal",
+   "arac": {
+    "model": "Volkswagen Golf",
+    "yil": 2023,
+    "boya": "metalik",
+    "parca_tercihi": "orijinal",
+    "servis": "yetkili"
+   },
+   "kalemler": [
+    {
+     "parca": "kaput",
+     "tespitler": [
+      {
+       "sinif": "surface_damage",
+       "guven": 0.7,
+       "oran": 0.28,
+       "uzama": 1.5,
+       "doluluk": 0.7
+      }
+     ]
+    },
+    {
+     "parca": "on_far",
+     "taraf": "sag",
+     "tespitler": [
+      {
+       "sinif": "broken_light",
+       "guven": 0.85,
+       "oran": 0.4
+      }
+     ]
+    },
+    {
+     "parca": "on_tampon",
+     "tespitler": [
+      {
+       "sinif": "lost_parts",
+       "guven": 0.6,
+       "oran": 0.12
+      },
+      {
+       "sinif": "surface_damage",
+       "guven": 0.5,
+       "oran": 0.05
+      }
+     ]
+    }
+   ],
+   "beklenen": {
+    "surum": "3.0",
+    "arac": {
+     "model": "Volkswagen Golf",
+     "fiyat_grubu": "ithal_premium",
+     "yil": 2023,
+     "far_tipi": "bilinmiyor",
+     "boya": "metalik",
+     "parca_tercihi": "orijinal",
+     "servis": "yetkili",
+     "rayic": null
+    },
+    "kalemler": [
+     {
+      "parca": "kaput",
+      "parca_ad": "Motor kaputu",
+      "taraf": null,
+      "tespit_sayisi": 1,
+      "siniflar": [
+       "surface_damage"
+      ],
+      "belirleyici_sinif": "surface_damage",
+      "oran": 0.28,
+      "siddet": "agir",
+      "siddet_kaynagi": "model",
+      "alt_tip": "gocuk",
+      "islem": "kaporta_agir",
+      "islem_ad": "Kaporta düzeltme + boya (ağır)",
+      "alternatifler": [
+       "Parça değişimi"
+      ],
+      "iscilik": [
+       15000,
+       35000
+      ],
+      "parca_bedeli": null,
+      "boya": null,
+      "toplam": [
+       15000,
+       35000
+      ],
+      "toplam_genis": [
+       9210,
+       48520
+      ],
+      "model_guvenilirligi": 0.227,
+      "fiyat_guveni": "aralik",
+      "fiyat_kaynagi": [],
+      "notlar": [
+       "Boyasız göçük düzeltme sadece boya çatlamamış ve panel arkasına erişim varsa uygulanabilir."
+      ]
+     },
+     {
+      "parca": "on_far",
+      "parca_ad": "Ön far",
+      "taraf": "sag",
+      "tespit_sayisi": 1,
+      "siniflar": [
+       "broken_light"
+      ],
+      "belirleyici_sinif": "broken_light",
+      "oran": 0.4,
+      "siddet": "agir",
+      "siddet_kaynagi": "model",
+      "alt_tip": "yok",
+      "islem": "degisim",
+      "islem_ad": "Parça değişimi",
+      "alternatifler": [],
+      "iscilik": [
+       2160,
+       6480
+      ],
+      "parca_bedeli": [
+       31000,
+       45000
+      ],
+      "boya": null,
+      "toplam": [
+       33160,
+       51480
+      ],
+      "toplam_genis": [
+       24300,
+       65230
+      ],
+      "model_guvenilirligi": 0.466,
+      "fiyat_guveni": "tahmin",
+      "fiyat_kaynagi": [
+       "TAHMİN: ithal_premium grubu far tablosu [orijinal] (Tucson halojen 6.000, Octavia halojen 12.235, Civic FE LED 14.659-18.486, Civic FC5 OEM ilanı 31.003; üst sınır TAHMİN)"
+      ],
+      "notlar": [
+       "Far/stop camının tek başına değişimi kaynaklarda doğrulanmadı; komple ünite değişimi varsayıldı."
+      ]
+     },
+     {
+      "parca": "on_tampon",
+      "parca_ad": "Ön tampon",
+      "taraf": null,
+      "tespit_sayisi": 2,
+      "siniflar": [
+       "lost_parts",
+       "surface_damage"
+      ],
+      "belirleyici_sinif": "surface_damage",
+      "oran": 0.05,
+      "siddet": "orta",
+      "siddet_kaynagi": "model",
+      "alt_tip": "belirsiz",
+      "islem": "plastik_tamir",
+      "islem_ad": "Plastik kaynak/onarım + boya + alt parça değişimi",
+      "alternatifler": [
+       "Parça değişimi"
+      ],
+      "iscilik": [
+       3660,
+       7820
+      ],
+      "parca_bedeli": [
+       4830,
+       9030
+      ],
+      "boya": [
+       7000,
+       8400
+      ],
+      "toplam": [
+       15490,
+       25250
+      ],
+      "toplam_genis": [
+       9000,
+       35820
+      ],
+      "model_guvenilirligi": 0.163,
+      "fiyat_guveni": "tahmin",
+      "fiyat_kaynagi": [
+       "Alt parça bandı (MAL kaynak tabloları): yan sanayi tampon ızgarası 900–1.250 TL, Egea sis farı 1.049–1.619 TL; orijinal Clio davlumbaz (Mais) 4.021,83 + KDV = 4.826 TL, tampon ızgarası orijinal 9.024,58 TL. Alt parça türü eksperce teyit edilmeli."
+      ],
+      "notlar": [
+       "Eksik parça küçük bir aksam (dodik, ızgara, kapak, braket) kabul edildi; parçanın tamamıysa eksper 'Panelin tamamı' seçmeli.",
+       "Hasar tipi (çizik/göçük) belirlenemedi; göçük kabul edildi.",
+       "Eksik alt parçanın değişimi bu kaleme eklendi."
+      ]
+     }
+    ],
+    "toplam_kdv_dahil": [
+     63650,
+     111730
+    ],
+    "toplam_genis_kdv_dahil": [
+     42510,
+     149570
+    ],
+    "bayraklar": [
+     "Tahmini üst sınır 40.000 TL'yi aşıyor: trafik sigortasında EKSİST üzerinden eksper ataması zorunlu."
+    ],
+    "uyarilar": [
+     "Bu bir ön değerlendirmedir; kesin tespit ruhsatlı sigorta eksperi tarafından yapılır.",
+     "Fotoğraftan görülemeyen hasarlar (tampon/panel arkası braketler, sensörler, şasi) söküm sonrası ortaya çıkabilir.",
+     "Şiddet eşikleri ve tamir yöntemi kuralları sezgiseldir; gerçek eksper verisiyle kalibre edilmemiştir.",
+     "Bazı fiyatlar kaynakta bulunamadığı için oran/çarpanla tahmin edilmiştir ('tahmin' etiketli kalemler)."
+    ]
+   }
+  },
+  {
+   "ad": "tucson_cam_camurluk",
+   "arac": {
+    "model": "Hyundai Tucson",
+    "yil": 2024,
+    "boya": "duz",
+    "servis": "ozel"
+   },
+   "kalemler": [
+    {
+     "parca": "on_cam",
+     "tespitler": [
+      {
+       "sinif": "broken_glass",
+       "guven": 0.93,
+       "oran": 0.3
+      }
+     ]
+    },
+    {
+     "parca": "on_camurluk",
+     "taraf": "sag",
+     "tespitler": [
+      {
+       "sinif": "surface_damage",
+       "guven": 0.65,
+       "oran": 0.03,
+       "uzama": 2.0,
+       "doluluk": 0.6
+      }
+     ]
+    }
+   ],
+   "beklenen": {
+    "surum": "3.0",
+    "arac": {
+     "model": "Hyundai Tucson",
+     "fiyat_grubu": "ithal_premium",
+     "yil": 2024,
+     "far_tipi": "bilinmiyor",
+     "boya": "duz",
+     "parca_tercihi": "yan_sanayi",
+     "servis": "ozel",
+     "rayic": null
+    },
+    "kalemler": [
+     {
+      "parca": "on_cam",
+      "parca_ad": "Ön cam",
+      "taraf": null,
+      "tespit_sayisi": 1,
+      "siniflar": [
+       "broken_glass"
+      ],
+      "belirleyici_sinif": "broken_glass",
+      "oran": 0.3,
+      "siddet": "agir",
+      "siddet_kaynagi": "model",
+      "alt_tip": "yok",
+      "islem": "degisim",
+      "islem_ad": "Parça değişimi",
+      "alternatifler": [],
+      "iscilik": null,
+      "parca_bedeli": [
+       2500,
+       8000
+      ],
+      "boya": null,
+      "toplam": [
+       2500,
+       8000
+      ],
+      "toplam_genis": [
+       2170,
+       9060
+      ],
+      "model_guvenilirligi": 0.735,
+      "fiyat_guveni": "aralik",
+      "fiyat_kaynagi": [
+       "MAL 9: karma servis aralığı, sensör ayrımı yok"
+      ],
+      "notlar": []
+     },
+     {
+      "parca": "on_camurluk",
+      "parca_ad": "Ön çamurluk",
+      "taraf": "sag",
+      "tespit_sayisi": 1,
+      "siniflar": [
+       "surface_damage"
+      ],
+      "belirleyici_sinif": "surface_damage",
+      "oran": 0.03,
+      "siddet": "hafif",
+      "siddet_kaynagi": "model",
+      "alt_tip": "gocuk",
+      "islem": "pdr_kucuk",
+      "islem_ad": "Boyasız göçük düzeltme (≤3 cm)",
+      "alternatifler": [
+       "Kaporta düzeltme + boya (küçük)"
+      ],
+      "iscilik": [
+       500,
+       2500
+      ],
+      "parca_bedeli": null,
+      "boya": null,
+      "toplam": [
+       500,
+       2500
+      ],
+      "toplam_genis": [
+       300,
+       3490
+      ],
+      "model_guvenilirligi": 0.211,
+      "fiyat_guveni": "aralik",
+      "fiyat_kaynagi": [],
+      "notlar": [
+       "Boyasız göçük düzeltme sadece boya çatlamamış ve panel arkasına erişim varsa uygulanabilir."
+      ]
+     }
+    ],
+    "toplam_kdv_dahil": [
+     3000,
+     10500
+    ],
+    "toplam_genis_kdv_dahil": [
+     2470,
+     12550
+    ],
+    "bayraklar": [],
+    "uyarilar": [
+     "Bu bir ön değerlendirmedir; kesin tespit ruhsatlı sigorta eksperi tarafından yapılır.",
+     "Fotoğraftan görülemeyen hasarlar (tampon/panel arkası braketler, sensörler, şasi) söküm sonrası ortaya çıkabilir.",
+     "Şiddet eşikleri ve tamir yöntemi kuralları sezgiseldir; gerçek eksper verisiyle kalibre edilmemiştir."
+    ]
+   }
+  },
+  {
+   "ad": "bilinmeyen_model_premium_kapi",
+   "arac": {
+    "model": "BMW 320i",
+    "fiyat_grubu": "ithal_premium",
+    "yil": 2018,
+    "boya": "sedefli"
+   },
+   "kalemler": [
+    {
+     "parca": "on_kapi",
+     "taraf": "sol",
+     "tespitler": [
+      {
+       "sinif": "punctured",
+       "guven": 0.7,
+       "oran": 0.04
+      }
+     ]
+    },
+    {
+     "parca": "arka_kapi",
+     "taraf": "sol",
+     "tespitler": [
+      {
+       "sinif": "surface_damage",
+       "guven": 0.6,
+       "oran": 0.15,
+       "alt_tip": "cizik"
+      }
+     ]
+    }
+   ],
+   "beklenen": {
+    "surum": "3.0",
+    "arac": {
+     "model": null,
+     "fiyat_grubu": "ithal_premium",
+     "yil": 2018,
+     "far_tipi": "bilinmiyor",
+     "boya": "sedefli",
+     "parca_tercihi": "yan_sanayi",
+     "servis": "esnaf",
+     "rayic": null
+    },
+    "kalemler": [
+     {
+      "parca": "on_kapi",
+      "parca_ad": "Ön kapı",
+      "taraf": "sol",
+      "tespit_sayisi": 1,
+      "siniflar": [
+       "punctured"
+      ],
+      "belirleyici_sinif": "punctured",
+      "oran": 0.04,
+      "siddet": "hafif",
+      "siddet_kaynagi": "model",
+      "alt_tip": "yok",
+      "islem": "kaporta_standart",
+      "islem_ad": "Kaporta düzeltme + macun + boya (standart)",
+      "alternatifler": [
+       "Parça değişimi"
+      ],
+      "iscilik": [
+       4000,
+       9000
+      ],
+      "parca_bedeli": null,
+      "boya": null,
+      "toplam": [
+       4000,
+       9000
+      ],
+      "toplam_genis": [
+       2750,
+       11820
+      ],
+      "model_guvenilirligi": 0.374,
+      "fiyat_guveni": "aralik",
+      "fiyat_kaynagi": [],
+      "notlar": []
+     },
+     {
+      "parca": "arka_kapi",
+      "parca_ad": "Arka kapı",
+      "taraf": "sol",
+      "tespit_sayisi": 1,
+      "siniflar": [
+       "surface_damage"
+      ],
+      "belirleyici_sinif": "surface_damage",
+      "oran": 0.15,
+      "siddet": "orta",
+      "siddet_kaynagi": "model",
+      "alt_tip": "cizik",
+      "islem": "lokal_boya",
+      "islem_ad": "Lokal boya",
+      "alternatifler": [
+       "Panel boyama"
+      ],
+      "iscilik": null,
+      "parca_bedeli": null,
+      "boya": [
+       7000,
+       12000
+      ],
+      "toplam": [
+       7000,
+       12000
+      ],
+      "toplam_genis": [
+       4180,
+       16830
+      ],
+      "model_guvenilirligi": 0.195,
+      "fiyat_guveni": "aralik",
+      "fiyat_kaynagi": [],
+      "notlar": []
+     }
+    ],
+    "toplam_kdv_dahil": [
+     11000,
+     21000
+    ],
+    "toplam_genis_kdv_dahil": [
+     6930,
+     28650
+    ],
+    "bayraklar": [],
+    "uyarilar": [
+     "Bu bir ön değerlendirmedir; kesin tespit ruhsatlı sigorta eksperi tarafından yapılır.",
+     "Fotoğraftan görülemeyen hasarlar (tampon/panel arkası braketler, sensörler, şasi) söküm sonrası ortaya çıkabilir.",
+     "Şiddet eşikleri ve tamir yöntemi kuralları sezgiseldir; gerçek eksper verisiyle kalibre edilmemiştir."
+    ]
+   }
+  },
+  {
+   "ad": "clio_stop_kdv_haric_kaynak",
+   "arac": {
+    "model": "Renault Clio",
+    "yil": 2021,
+    "parca_tercihi": "orijinal",
+    "rayic": 30000
+   },
+   "kalemler": [
+    {
+     "parca": "stop_lambasi",
+     "taraf": "sol",
+     "tespitler": [
+      {
+       "sinif": "broken_light",
+       "guven": 0.8,
+       "oran": 0.5
+      }
+     ]
+    },
+    {
+     "parca": "arka_tampon",
+     "tespitler": [
+      {
+       "sinif": "punctured",
+       "guven": 0.6,
+       "oran": 0.25
+      }
+     ]
+    },
+    {
+     "parca": "yan_cam",
+     "taraf": "sol",
+     "tespitler": []
+    }
+   ],
+   "beklenen": {
+    "surum": "3.0",
+    "arac": {
+     "model": "Renault Clio",
+     "fiyat_grubu": "yerli",
+     "yil": 2021,
+     "far_tipi": "bilinmiyor",
+     "boya": "metalik",
+     "parca_tercihi": "orijinal",
+     "servis": "esnaf",
+     "rayic": 30000
+    },
+    "kalemler": [
+     {
+      "parca": "stop_lambasi",
+      "parca_ad": "Stop lambası",
+      "taraf": "sol",
+      "tespit_sayisi": 1,
+      "siniflar": [
+       "broken_light"
+      ],
+      "belirleyici_sinif": "broken_light",
+      "oran": 0.5,
+      "siddet": "agir",
+      "siddet_kaynagi": "model",
+      "alt_tip": "yok",
+      "islem": "degisim",
+      "islem_ad": "Parça değişimi",
+      "alternatifler": [],
+      "iscilik": [
+       330,
+       1100
+      ],
+      "parca_bedeli": [
+       9250,
+       9250
+      ],
+      "boya": null,
+      "toplam": [
+       9580,
+       10350
+      ],
+      "toplam_genis": [
+       6890,
+       13260
+      ],
+      "model_guvenilirligi": 0.438,
+      "fiyat_guveni": "kesin",
+      "fiyat_kaynagi": [
+       "MAL 3: makyajlı dış stop Mais, 7.708,33 + KDV"
+      ],
+      "notlar": [
+       "Far/stop camının tek başına değişimi kaynaklarda doğrulanmadı; komple ünite değişimi varsayıldı."
+      ]
+     },
+     {
+      "parca": "arka_tampon",
+      "parca_ad": "Arka tampon",
+      "taraf": null,
+      "tespit_sayisi": 1,
+      "siniflar": [
+       "punctured"
+      ],
+      "belirleyici_sinif": "punctured",
+      "oran": 0.25,
+      "siddet": "agir",
+      "siddet_kaynagi": "model",
+      "alt_tip": "yok",
+      "islem": "degisim",
+      "islem_ad": "Parça değişimi",
+      "alternatifler": [],
+      "iscilik": [
+       3000,
+       5000
+      ],
+      "parca_bedeli": [
+       6940,
+       12720
+      ],
+      "boya": [
+       7000,
+       8400
+      ],
+      "toplam": [
+       16940,
+       26120
+      ],
+      "toplam_genis": [
+       11190,
+       35000
+      ],
+      "model_guvenilirligi": 0.32,
+      "fiyat_guveni": "tahmin",
+      "fiyat_kaynagi": [
+       "Yan sanayi fiyatı × orijinal çarpanı (2.67–3.18); MAL 3: liste aralığı (güncelliği teyitsiz)"
+      ],
+      "notlar": []
+     },
+     {
+      "parca": "yan_cam",
+      "parca_ad": "Yan cam",
+      "taraf": "sol",
+      "tespit_sayisi": 0,
+      "islem": null,
+      "toplam": [
+       0,
+       0
+      ],
+      "toplam_genis": [
+       0,
+       0
+      ],
+      "notlar": [
+       "Bu fotoğrafta hasar tespit edilmedi."
+      ]
+     }
+    ],
+    "toplam_kdv_dahil": [
+     26520,
+     36470
+    ],
+    "toplam_genis_kdv_dahil": [
+     18080,
+     48260
+    ],
+    "bayraklar": [
+     "Tahmini üst sınır 40.000 TL'yi aşıyor: trafik sigortasında EKSİST üzerinden eksper ataması zorunlu.",
+     "Tahmini onarım bedeli rayiç değeri aşıyor: tam hasar (pert) değerlendirmesi gerekebilir."
+    ],
+    "uyarilar": [
+     "Bu bir ön değerlendirmedir; kesin tespit ruhsatlı sigorta eksperi tarafından yapılır.",
+     "Fotoğraftan görülemeyen hasarlar (tampon/panel arkası braketler, sensörler, şasi) söküm sonrası ortaya çıkabilir.",
+     "Şiddet eşikleri ve tamir yöntemi kuralları sezgiseldir; gerçek eksper verisiyle kalibre edilmemiştir.",
+     "Bazı fiyatlar kaynakta bulunamadığı için oran/çarpanla tahmin edilmiştir ('tahmin' etiketli kalemler)."
+    ]
+   }
+  },
+  {
+   "ad": "uyumsuz_sinif_ve_belirsiz_tip",
+   "arac": {
+    "model": "Hyundai i20",
+    "yil": 2015
+   },
+   "kalemler": [
+    {
+     "parca": "on_camurluk",
+     "taraf": "sol",
+     "tespitler": [
+      {
+       "sinif": "broken_light",
+       "guven": 0.5,
+       "oran": 0.02
+      },
+      {
+       "sinif": "surface_damage",
+       "guven": 0.4,
+       "oran": 0.02
+      }
+     ]
+    },
+    {
+     "parca": "arka_tampon",
+     "tespitler": [
+      {
+       "sinif": "surface_damage",
+       "guven": 0.9,
+       "oran": 0.5
+      }
+     ]
+    }
+   ],
+   "beklenen": {
+    "surum": "3.0",
+    "arac": {
+     "model": "Hyundai i20",
+     "fiyat_grubu": "yerli",
+     "yil": 2015,
+     "far_tipi": "bilinmiyor",
+     "boya": "metalik",
+     "parca_tercihi": "yan_sanayi",
+     "servis": "esnaf",
+     "rayic": null
+    },
+    "kalemler": [
+     {
+      "parca": "on_camurluk",
+      "parca_ad": "Ön çamurluk",
+      "taraf": "sol",
+      "tespit_sayisi": 2,
+      "siniflar": [
+       "broken_light",
+       "surface_damage"
+      ],
+      "belirleyici_sinif": "surface_damage",
+      "oran": 0.02,
+      "siddet": "hafif",
+      "siddet_kaynagi": "model",
+      "alt_tip": "belirsiz",
+      "islem": "pdr_kucuk",
+      "islem_ad": "Boyasız göçük düzeltme (≤3 cm)",
+      "alternatifler": [
+       "Kaporta düzeltme + boya (küçük)"
+      ],
+      "iscilik": [
+       500,
+       2500
+      ],
+      "parca_bedeli": null,
+      "boya": null,
+      "toplam": [
+       500,
+       2500
+      ],
+      "toplam_genis": [
+       280,
+       3590
+      ],
+      "model_guvenilirligi": 0.13,
+      "fiyat_guveni": "aralik",
+      "fiyat_kaynagi": [],
+      "notlar": [
+       "Kırık far tespiti seçilen parçayla uyumsuz; maliyete katılmadı, eksper kontrol etmeli.",
+       "Hasar tipi (çizik/göçük) belirlenemedi; göçük kabul edildi.",
+       "Boyasız göçük düzeltme sadece boya çatlamamış ve panel arkasına erişim varsa uygulanabilir."
+      ]
+     },
+     {
+      "parca": "arka_tampon",
+      "parca_ad": "Arka tampon",
+      "taraf": null,
+      "tespit_sayisi": 1,
+      "siniflar": [
+       "surface_damage"
+      ],
+      "belirleyici_sinif": "surface_damage",
+      "oran": 0.5,
+      "siddet": "agir",
+      "siddet_kaynagi": "model",
+      "alt_tip": "belirsiz",
+      "islem": "degisim",
+      "islem_ad": "Parça değişimi",
+      "alternatifler": [
+       "Plastik kaynak/onarım + boya"
+      ],
+      "iscilik": [
+       3000,
+       5000
+      ],
+      "parca_bedeli": [
+       2250,
+       6750
+      ],
+      "boya": [
+       7000,
+       8400
+      ],
+      "toplam": [
+       12250,
+       20150
+      ],
+      "toplam_genis": [
+       7920,
+       27280
+      ],
+      "model_guvenilirligi": 0.293,
+      "fiyat_guveni": "tahmin",
+      "fiyat_kaynagi": [
+       "TAHMİN: yerli grubu tampon bandı (Egea 2.120-8.500, i20 3.175-7.390, Clio 2.700-6.340) × parça oranı 0.9"
+      ],
+      "notlar": [
+       "Hasar tipi (çizik/göçük) belirlenemedi; göçük kabul edildi."
+      ]
+     }
+    ],
+    "toplam_kdv_dahil": [
+     12750,
+     22650
+    ],
+    "toplam_genis_kdv_dahil": [
+     8200,
+     30870
+    ],
+    "bayraklar": [],
+    "uyarilar": [
+     "Bu bir ön değerlendirmedir; kesin tespit ruhsatlı sigorta eksperi tarafından yapılır.",
+     "Fotoğraftan görülemeyen hasarlar (tampon/panel arkası braketler, sensörler, şasi) söküm sonrası ortaya çıkabilir.",
+     "Şiddet eşikleri ve tamir yöntemi kuralları sezgiseldir; gerçek eksper verisiyle kalibre edilmemiştir.",
+     "Bazı fiyatlar kaynakta bulunamadığı için oran/çarpanla tahmin edilmiştir ('tahmin' etiketli kalemler)."
+    ]
+   }
+  },
+  {
+   "ad": "v2_siddet_duzeltme_alt_parca",
+   "arac": {
+    "model": "Fiat Egea",
+    "yil": 2020,
+    "parca_tercihi": "orijinal",
+    "servis": "yetkili"
+   },
+   "kalemler": [
+    {
+     "parca": "on_kapi",
+     "taraf": "sol",
+     "siddet_override": "agir",
+     "tespitler": [
+      {
+       "sinif": "surface_damage",
+       "guven": 0.7,
+       "oran": 0.02,
+       "uzama": 1.3,
+       "doluluk": 0.8
+      }
+     ]
+    },
+    {
+     "parca": "on_tampon",
+     "tespitler": [
+      {
+       "sinif": "lost_parts",
+       "guven": 0.8,
+       "oran": 0.04
+      },
+      {
+       "sinif": "surface_damage",
+       "guven": 0.6,
+       "oran": 0.03,
+       "alt_tip": "cizik"
+      }
+     ]
+    },
+    {
+     "parca": "arka_tampon",
+     "tespitler": [
+      {
+       "sinif": "lost_parts",
+       "guven": 0.7,
+       "oran": 0.2,
+       "kapsam": "panel"
+      }
+     ]
+    }
+   ],
+   "beklenen": {
+    "surum": "3.0",
+    "arac": {
+     "model": "Fiat Egea",
+     "fiyat_grubu": "yerli",
+     "yil": 2020,
+     "far_tipi": "bilinmiyor",
+     "boya": "metalik",
+     "parca_tercihi": "orijinal",
+     "servis": "yetkili",
+     "rayic": null
+    },
+    "kalemler": [
+     {
+      "parca": "on_kapi",
+      "parca_ad": "Ön kapı",
+      "taraf": "sol",
+      "tespit_sayisi": 1,
+      "siniflar": [
+       "surface_damage"
+      ],
+      "belirleyici_sinif": "surface_damage",
+      "oran": 0.02,
+      "siddet": "agir",
+      "siddet_kaynagi": "eksper",
+      "alt_tip": "gocuk",
+      "islem": "kaporta_agir",
+      "islem_ad": "Kaporta düzeltme + boya (ağır)",
+      "alternatifler": [
+       "Parça değişimi"
+      ],
+      "iscilik": [
+       15000,
+       35000
+      ],
+      "parca_bedeli": null,
+      "boya": null,
+      "toplam": [
+       15000,
+       35000
+      ],
+      "toplam_genis": [
+       9210,
+       48520
+      ],
+      "model_guvenilirligi": 0.227,
+      "fiyat_guveni": "aralik",
+      "fiyat_kaynagi": [],
+      "notlar": [
+       "Boyasız göçük düzeltme sadece boya çatlamamış ve panel arkasına erişim varsa uygulanabilir."
+      ]
+     },
+     {
+      "parca": "on_tampon",
+      "parca_ad": "Ön tampon",
+      "taraf": null,
+      "tespit_sayisi": 2,
+      "siniflar": [
+       "lost_parts",
+       "surface_damage"
+      ],
+      "belirleyici_sinif": "surface_damage",
+      "oran": 0.03,
+      "siddet": "hafif",
+      "siddet_kaynagi": "model",
+      "alt_tip": "cizik",
+      "islem": "rotus",
+      "islem_ad": "Rötuş / pasta + alt parça değişimi",
+      "alternatifler": [
+       "Lokal boya"
+      ],
+      "iscilik": [
+       2160,
+       4320
+      ],
+      "parca_bedeli": [
+       4830,
+       9030
+      ],
+      "boya": [
+       1000,
+       2000
+      ],
+      "toplam": [
+       7990,
+       15350
+      ],
+      "toplam_genis": [
+       4770,
+       21530
+      ],
+      "model_guvenilirligi": 0.195,
+      "fiyat_guveni": "aralik",
+      "fiyat_kaynagi": [
+       "Alt parça bandı (MAL kaynak tabloları): yan sanayi tampon ızgarası 900–1.250 TL, Egea sis farı 1.049–1.619 TL; orijinal Clio davlumbaz (Mais) 4.021,83 + KDV = 4.826 TL, tampon ızgarası orijinal 9.024,58 TL. Alt parça türü eksperce teyit edilmeli."
+      ],
+      "notlar": [
+       "Eksik parça küçük bir aksam (dodik, ızgara, kapak, braket) kabul edildi; parçanın tamamıysa eksper 'Panelin tamamı' seçmeli.",
+       "Eksik alt parçanın değişimi bu kaleme eklendi."
+      ]
+     },
+     {
+      "parca": "arka_tampon",
+      "parca_ad": "Arka tampon",
+      "taraf": null,
+      "tespit_sayisi": 1,
+      "siniflar": [
+       "lost_parts"
+      ],
+      "belirleyici_sinif": "lost_parts",
+      "oran": 0.2,
+      "siddet": "agir",
+      "siddet_kaynagi": "model",
+      "alt_tip": "yok",
+      "islem": "degisim",
+      "islem_ad": "Parça değişimi",
+      "alternatifler": [],
+      "iscilik": [
+       3000,
+       5000
+      ],
+      "parca_bedeli": [
+       28570,
+       34030
+      ],
+      "boya": [
+       7000,
+       8400
+      ],
+      "toplam": [
+       38570,
+       47430
+      ],
+      "toplam_genis": [
+       28560,
+       59740
+      ],
+      "model_guvenilirligi": 0.481,
+      "fiyat_guveni": "tahmin",
+      "fiyat_kaynagi": [
+       "Yan sanayi fiyatı × orijinal çarpanı (2.67–3.18); EKS 2.4: 2016+ Taiwan muadil astarlı 735659860"
+      ],
+      "notlar": [
+       "Eksik parça: eksper parçanın tamamının değişeceğini belirtti."
+      ]
+     }
+    ],
+    "toplam_kdv_dahil": [
+     61560,
+     97780
+    ],
+    "toplam_genis_kdv_dahil": [
+     42540,
+     129790
+    ],
+    "bayraklar": [
+     "Tahmini üst sınır 40.000 TL'yi aşıyor: trafik sigortasında EKSİST üzerinden eksper ataması zorunlu."
+    ],
+    "uyarilar": [
+     "Bu bir ön değerlendirmedir; kesin tespit ruhsatlı sigorta eksperi tarafından yapılır.",
+     "Fotoğraftan görülemeyen hasarlar (tampon/panel arkası braketler, sensörler, şasi) söküm sonrası ortaya çıkabilir.",
+     "Şiddet eşikleri ve tamir yöntemi kuralları sezgiseldir; gerçek eksper verisiyle kalibre edilmemiştir.",
+     "Bazı fiyatlar kaynakta bulunamadığı için oran/çarpanla tahmin edilmiştir ('tahmin' etiketli kalemler)."
+    ]
+   }
+  }
+ ],
+ "kalem_sapmasi": [
+  {
+   "eksper_tl": 5000,
+   "alt": 4000,
+   "ust": 6000,
+   "beklenen": {
+    "d": 0.0,
+    "yon": 0
+   }
+  },
+  {
+   "eksper_tl": 9000,
+   "alt": 4000,
+   "ust": 6000,
+   "beklenen": {
+    "d": 1.8170594925112873,
+    "yon": 1
+   }
+  },
+  {
+   "eksper_tl": 2000,
+   "alt": 4000,
+   "ust": 6000,
+   "beklenen": {
+    "d": 3.10628371950539,
+    "yon": -1
+   }
+  },
+  {
+   "eksper_tl": 7200,
+   "alt": 4500,
+   "ust": 5200,
+   "beklenen": {
+    "d": 1.458354492065956,
+    "yon": 1
+   }
+  },
+  {
+   "eksper_tl": 12000,
+   "alt": 3000,
+   "ust": 18000,
+   "beklenen": {
+    "d": 0.0,
+    "yon": 0
+   }
+  },
+  {
+   "eksper_tl": 100,
+   "alt": 3000,
+   "ust": 3000,
+   "beklenen": {
+    "d": 15.242194370532847,
+    "yon": -1
+   }
+  }
+ ],
+ "dosya_skoru": {
+  "girdi": [
+   {
+    "eksper_tl": 5000,
+    "alt": 4000,
+    "ust": 6000,
+    "agirlik": 0.8
+   },
+   {
+    "eksper_tl": 9000,
+    "alt": 4000,
+    "ust": 6000,
+    "agirlik": 0.8
+   },
+   {
+    "eksper_tl": 2000,
+    "alt": 4000,
+    "ust": 6000,
+    "agirlik": 0.3
+   },
+   {
+    "eksper_tl": 7200,
+    "alt": 4500,
+    "ust": 5200,
+    "agirlik": 0.6
+   },
+   {
+    "eksper_tl": 12000,
+    "alt": 3000,
+    "ust": 18000,
+    "agirlik": 0.2
+   },
+   {
+    "eksper_tl": 100,
+    "alt": 3000,
+    "ust": 3000,
+    "agirlik": 0.5
+   }
+  ],
+  "beklenen": {
+   "skor": 31.25,
+   "kalemler": [
+    {
+     "d": 0.0,
+     "yon": 0,
+     "agirlik": 0.8,
+     "bayrak": "yesil"
+    },
+    {
+     "d": 1.8170594925112873,
+     "yon": 1,
+     "agirlik": 0.8,
+     "bayrak": "kirmizi"
+    },
+    {
+     "d": 3.10628371950539,
+     "yon": -1,
+     "agirlik": 0.3,
+     "bayrak": "kirmizi"
+    },
+    {
+     "d": 1.458354492065956,
+     "yon": 1,
+     "agirlik": 0.6,
+     "bayrak": "kirmizi"
+    },
+    {
+     "d": 0.0,
+     "yon": 0,
+     "agirlik": 0.2,
+     "bayrak": "yesil"
+    },
+    {
+     "d": 15.242194370532847,
+     "yon": -1,
+     "agirlik": 0.5,
+     "bayrak": "kirmizi"
+    }
+   ],
+   "egilim": 0.0
+  }
+ },
+ "genel_skor": {
+  "girdi": [
+   95,
+   90,
+   40,
+   88,
+   92,
+   91,
+   30,
+   85,
+   87,
+   90,
+   89
+  ],
+  "beklenen": {
+   "skor": 85.02,
+   "dosya_sayisi": 11,
+   "yeterli": true
+  }
+ }
+}

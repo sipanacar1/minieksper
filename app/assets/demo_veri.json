@@ -1,0 +1,16 @@
+{
+  "_aciklama": "Demo hesapları ve ÖRNEK anlaşmalı servisler. Servis adları kurgusaldır (gerçek işletmelere uydurma güven skoru atfetmemek için). Gerçek kullanımda bu bilgiler sigorta şirketinin sunucusundan gelir.",
+  "kullanicilar": [
+    {"id": "admin", "kullaniciAdi": "admin", "sifre": "admin2026", "ad": "Sigorta Şirketi Yöneticisi", "rol": "admin"},
+    {"id": "eksper1", "kullaniciAdi": "eksper1", "sifre": "eksper2026", "ad": "Ahmet Yılmaz", "rol": "eksper"},
+    {"id": "eksper2", "kullaniciAdi": "eksper2", "sifre": "eksper2026", "ad": "Elif Demir", "rol": "eksper"}
+  ],
+  "servisler": [
+    {"id": "s1", "ad": "Servis A (örnek)", "tur": "yetkili", "ilce": "Kadıköy"},
+    {"id": "s2", "ad": "Servis B (örnek)", "tur": "yetkili", "ilce": "Sarıyer"},
+    {"id": "s3", "ad": "Servis C (örnek)", "tur": "ozel", "ilce": "Ümraniye"},
+    {"id": "s4", "ad": "Servis D (örnek)", "tur": "ozel", "ilce": "Beşiktaş"},
+    {"id": "s5", "ad": "Servis E (örnek)", "tur": "esnaf", "ilce": "İkitelli Sanayi"},
+    {"id": "s6", "ad": "Servis F (örnek)", "tur": "esnaf", "ilce": "Maltepe"}
+  ]
+}

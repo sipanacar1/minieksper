@@ -1,0 +1,1007 @@
+{
+  "meta": {
+    "surum": "3.0",
+    "tarih": "2026-12-05",
+    "para_birimi": "TRY",
+    "kdv_orani": 0.2,
+    "kdv_notu": "E-ticaret parça fiyatları ve atölye teklifleri KDV dahil kabul edilmiştir. '+KDV' olarak listelenen kalemlere %20 eklenmiştir (kdv_dahil=false).",
+    "kaynak_belgeler": {
+      "MAL": "Türkiye Araç Hasar Maliyet Araştırması.pdf (Gemini Deep Research, 1 Aralık 2026)",
+      "EKS": "Türk Sigorta Ekspertizi ve AI.pdf (Gemini Deep Research, 25 Kasım 2026)"
+    },
+    "guven_tanimi": {
+      "kesin": "Tek ürün/ilan için doğrulanmış perakende fiyat",
+      "aralik": "Birden çok ilan veya liste aralığı",
+      "tahmin": "Kaynakta yok; oran/çarpan ile türetildi (raporlarda ayrıca işaretlenir)"
+    },
+    "uyari": "Gerçek kullanımda bu tablo sigorta şirketinin parça/işçilik veritabanıyla (Audatex vb.) değiştirilmelidir."
+  },
+  "siniflar": [
+    "broken_light",
+    "lost_parts",
+    "surface_damage",
+    "punctured",
+    "broken_glass"
+  ],
+  "sinif_tr": {
+    "broken_light": "Kırık far/stop",
+    "lost_parts": "Kopmuş/kayıp parça",
+    "surface_damage": "Yüzey hasarı (çizik/göçük/yırtık)",
+    "punctured": "Delinme",
+    "broken_glass": "Kırık cam"
+  },
+  "model_guvenilirligi": {
+    "_kaynak": "YOLOv8x-seg 5 sınıf, VehiDE resmi test seti (2322 görüntü) sınıf bazında maske AP50, best.pt (epoch 53). LiteRT INT8 400 görüntülük alt kümede aynı (maske mAP50 0.577 vs 0.577).",
+    "broken_light": 0.548,
+    "lost_parts": 0.687,
+    "surface_damage": 0.325,
+    "punctured": 0.534,
+    "broken_glass": 0.79
+  },
+  "parcalar": {
+    "on_tampon": {
+      "ad": "Ön tampon",
+      "malzeme": "plastik",
+      "boya_sinifi": "tampon",
+      "taraf": false,
+      "degisim_saat": null,
+      "degisim_sabit": [
+        3000,
+        5000
+      ]
+    },
+    "arka_tampon": {
+      "ad": "Arka tampon",
+      "malzeme": "plastik",
+      "boya_sinifi": "tampon",
+      "taraf": false,
+      "degisim_saat": null,
+      "degisim_sabit": [
+        3000,
+        5000
+      ]
+    },
+    "kaput": {
+      "ad": "Motor kaputu",
+      "malzeme": "metal",
+      "boya_sinifi": "kaput",
+      "taraf": false,
+      "degisim_saat": [
+        1.5,
+        2.5
+      ],
+      "degisim_sabit": null
+    },
+    "on_camurluk": {
+      "ad": "Ön çamurluk",
+      "malzeme": "metal",
+      "boya_sinifi": "camurluk",
+      "taraf": true,
+      "degisim_saat": [
+        1.5,
+        3.0
+      ],
+      "degisim_sabit": null
+    },
+    "arka_camurluk": {
+      "ad": "Arka çamurluk",
+      "malzeme": "metal",
+      "boya_sinifi": "camurluk",
+      "taraf": true,
+      "degisim_saat": [
+        6.0,
+        10.0
+      ],
+      "degisim_sabit": null
+    },
+    "on_kapi": {
+      "ad": "Ön kapı",
+      "malzeme": "metal",
+      "boya_sinifi": "kapi",
+      "taraf": true,
+      "degisim_saat": [
+        2.0,
+        4.0
+      ],
+      "degisim_sabit": null
+    },
+    "arka_kapi": {
+      "ad": "Arka kapı",
+      "malzeme": "metal",
+      "boya_sinifi": "kapi",
+      "taraf": true,
+      "degisim_saat": [
+        2.0,
+        4.0
+      ],
+      "degisim_sabit": null
+    },
+    "bagaj_kapagi": {
+      "ad": "Bagaj kapağı",
+      "malzeme": "metal",
+      "boya_sinifi": "bagaj",
+      "taraf": false,
+      "degisim_saat": [
+        1.5,
+        3.0
+      ],
+      "degisim_sabit": null
+    },
+    "tavan": {
+      "ad": "Tavan",
+      "malzeme": "metal",
+      "boya_sinifi": "tavan",
+      "taraf": false,
+      "degisim_saat": [
+        10.0,
+        16.0
+      ],
+      "degisim_sabit": null
+    },
+    "on_far": {
+      "ad": "Ön far",
+      "malzeme": "aydinlatma",
+      "boya_sinifi": null,
+      "taraf": true,
+      "degisim_saat": [
+        0.5,
+        1.5
+      ],
+      "degisim_sabit": null
+    },
+    "stop_lambasi": {
+      "ad": "Stop lambası",
+      "malzeme": "aydinlatma",
+      "boya_sinifi": null,
+      "taraf": true,
+      "degisim_saat": [
+        0.3,
+        1.0
+      ],
+      "degisim_sabit": null
+    },
+    "dis_ayna": {
+      "ad": "Dış dikiz aynası",
+      "malzeme": "ayna",
+      "boya_sinifi": null,
+      "taraf": true,
+      "degisim_saat": [
+        0.5,
+        1.0
+      ],
+      "degisim_sabit": null
+    },
+    "on_cam": {
+      "ad": "Ön cam",
+      "malzeme": "cam",
+      "boya_sinifi": null,
+      "taraf": false,
+      "degisim_saat": null,
+      "degisim_sabit": null
+    },
+    "arka_cam": {
+      "ad": "Arka cam",
+      "malzeme": "cam",
+      "boya_sinifi": null,
+      "taraf": false,
+      "degisim_saat": null,
+      "degisim_sabit": null
+    },
+    "yan_cam": {
+      "ad": "Yan cam",
+      "malzeme": "cam",
+      "boya_sinifi": null,
+      "taraf": true,
+      "degisim_saat": null,
+      "degisim_sabit": null
+    }
+  },
+  "_degisim_saat_notu": "Tampon sök-tak 3.000–5.000 TL (MAL 2A-6). Diğer parçaların değişim süreleri kaynakta YOK; saat değerleri tahmindir ve saatlik ücretle çarpılır.",
+  "araclar": {
+    "Fiat Egea": {
+      "segment": "C",
+      "fiyat_grubu": "yerli",
+      "takma_adlar": [
+        "egea",
+        "tipo"
+      ]
+    },
+    "Toyota Corolla": {
+      "segment": "C",
+      "fiyat_grubu": "yerli",
+      "takma_adlar": [
+        "corolla"
+      ]
+    },
+    "Renault Clio": {
+      "segment": "B",
+      "fiyat_grubu": "yerli",
+      "takma_adlar": [
+        "clio",
+        "clio 5"
+      ]
+    },
+    "Hyundai i20": {
+      "segment": "B",
+      "fiyat_grubu": "yerli",
+      "takma_adlar": [
+        "i20"
+      ]
+    },
+    "Dacia Sandero": {
+      "segment": "B",
+      "fiyat_grubu": "ithal_ekonomik",
+      "takma_adlar": [
+        "sandero"
+      ]
+    },
+    "Toyota Yaris": {
+      "segment": "B",
+      "fiyat_grubu": "ithal_ekonomik",
+      "takma_adlar": [
+        "yaris"
+      ]
+    },
+    "Peugeot 208": {
+      "segment": "B",
+      "fiyat_grubu": "ithal_ekonomik",
+      "takma_adlar": [
+        "208"
+      ]
+    },
+    "Hyundai i10": {
+      "segment": "A",
+      "fiyat_grubu": "ithal_ekonomik",
+      "takma_adlar": [
+        "i10"
+      ]
+    },
+    "Fiat 500": {
+      "segment": "A",
+      "fiyat_grubu": "ithal_ekonomik",
+      "takma_adlar": [
+        "500"
+      ]
+    },
+    "Honda Civic": {
+      "segment": "C",
+      "fiyat_grubu": "ithal_premium",
+      "takma_adlar": [
+        "civic"
+      ]
+    },
+    "Volkswagen Golf": {
+      "segment": "C",
+      "fiyat_grubu": "ithal_premium",
+      "takma_adlar": [
+        "golf",
+        "golf 8"
+      ]
+    },
+    "Skoda Octavia": {
+      "segment": "C",
+      "fiyat_grubu": "ithal_premium",
+      "takma_adlar": [
+        "octavia"
+      ]
+    },
+    "Ford Focus": {
+      "segment": "C",
+      "fiyat_grubu": "ithal_premium",
+      "takma_adlar": [
+        "focus"
+      ]
+    },
+    "Opel Astra": {
+      "segment": "C",
+      "fiyat_grubu": "ithal_premium",
+      "takma_adlar": [
+        "astra"
+      ]
+    },
+    "Volkswagen Passat": {
+      "segment": "D",
+      "fiyat_grubu": "ithal_premium",
+      "takma_adlar": [
+        "passat"
+      ]
+    },
+    "Hyundai Tucson": {
+      "segment": "SUV",
+      "fiyat_grubu": "ithal_premium",
+      "takma_adlar": [
+        "tucson"
+      ]
+    },
+    "Toyota RAV4": {
+      "segment": "SUV",
+      "fiyat_grubu": "ithal_premium",
+      "takma_adlar": [
+        "rav4"
+      ]
+    }
+  },
+  "_fiyat_grubu_notu": "MAL 2B: Türkiye'de parça fiyatını segmentten çok yerli üretim / ithal ayrımı belirliyor. Bu yüzden yedek tablo segment yerine 3 fiyat grubuna dayanır. Corolla (Sakarya), Clio (Bursa), Egea (Bursa), i20 (İzmit) yerli üretim.",
+  "parca_fiyatlari": [
+    {
+      "model": "Fiat Egea",
+      "parca": "on_tampon",
+      "tip": "yan_sanayi",
+      "min": 2120,
+      "max": 8500,
+      "guven": "aralik",
+      "kaynak": "EKS 2.4: 2015+ takviyesiz 2.120, 2021-24 DEGA 8.500; MAL: 2021-25 sıfır 2.275",
+      "url": "https://www.ygnrenault.com/kategori/egea"
+    },
+    {
+      "model": "Fiat Egea",
+      "parca": "on_tampon",
+      "tip": "orijinal",
+      "min": 15310,
+      "max": 15310,
+      "guven": "kesin",
+      "kaynak": "EKS 2.4: 2021-25 OEM takviyeli 735734383",
+      "url": "https://www.bizimparcaci.com/urun-kategori/fiat/fiat-egea-2021-2025/"
+    },
+    {
+      "model": "Fiat Egea",
+      "parca": "arka_tampon",
+      "tip": "yan_sanayi",
+      "min": 10701,
+      "max": 10701,
+      "guven": "kesin",
+      "kaynak": "EKS 2.4: 2016+ Taiwan muadil astarlı 735659860",
+      "url": "https://otoparcasan.com/oto-yedek-parca/fiat_egea/tampon"
+    },
+    {
+      "model": "Fiat Egea",
+      "parca": "on_camurluk",
+      "tip": "yan_sanayi",
+      "min": 3777,
+      "max": 4970,
+      "guven": "aralik",
+      "kaynak": "MAL 1: sağ ön, ref 52012209",
+      "url": "https://yandex.com.tr/shopping/t/fiat-egea-sa-on-camurluk"
+    },
+    {
+      "model": "Fiat Egea",
+      "parca": "arka_camurluk",
+      "tip": "orijinal",
+      "min": 19391,
+      "max": 19391,
+      "guven": "kesin",
+      "kaynak": "MAL 1: Sedan sol arka çamurluk Opar",
+      "url": "https://www.opelyedekleri.com/kategori/egea-dis-karoseri-ve-kaporta"
+    },
+    {
+      "model": "Fiat Egea",
+      "parca": "on_far",
+      "varyant": "halojen",
+      "tip": "yan_sanayi",
+      "min": 3349,
+      "max": 5200,
+      "guven": "aralik",
+      "kaynak": "EKS 1.3: 2015-25 motorlu halojen tek far",
+      "url": "https://www.cimri.com/egea-far?page=4"
+    },
+    {
+      "model": "Fiat Egea",
+      "parca": "on_far",
+      "varyant": "led",
+      "tip": "yan_sanayi",
+      "min": 12518,
+      "max": 19000,
+      "guven": "aralik",
+      "kaynak": "EKS 1.3: 2021+ Full LED tek far (Ayfar/yan sanayi)",
+      "url": "https://www.cimri.com/egea-far?page=4"
+    },
+    {
+      "model": "Fiat Egea",
+      "parca": "on_far",
+      "tip": "orijinal",
+      "min": 29852,
+      "max": 34106,
+      "guven": "aralik",
+      "kaynak": "MAL 1: Opar sağ 52145158 / sol motorlu 51984488",
+      "url": "https://www.opelyedekleri.com/kategori/egea-dis-karoseri-ve-kaporta"
+    },
+    {
+      "model": "Fiat Egea",
+      "parca": "on_cam",
+      "tip": "yan_sanayi",
+      "min": 2400,
+      "max": 2900,
+      "guven": "aralik",
+      "montaj_dahil": true,
+      "kaynak": "EKS 1.3: Egea/i20 ön cam değişimi",
+      "url": "https://motorluhaber.com/araba-cam-fiyatlari/"
+    },
+    {
+      "model": "Toyota Corolla",
+      "parca": "on_far",
+      "tip": "yan_sanayi",
+      "min": 5280,
+      "max": 18947,
+      "guven": "aralik",
+      "kaynak": "EKS 1.3: 2019-26 Sedan tek far, muadil→LED",
+      "url": "https://bayramoto.com.tr/magaza/far-toyota-corolla-2019-2025-sag/"
+    },
+    {
+      "model": "Toyota Corolla",
+      "parca": "on_cam",
+      "tip": "yan_sanayi",
+      "min": 7500,
+      "max": 7500,
+      "guven": "kesin",
+      "montaj_dahil": true,
+      "kaynak": "EKS 1.3: Corolla ön cam ortalama",
+      "url": "https://motorluhaber.com/araba-cam-fiyatlari/"
+    },
+    {
+      "model": "Toyota Corolla",
+      "parca": "on_cam",
+      "tip": "orijinal",
+      "min": 7500,
+      "max": 25000,
+      "guven": "aralik",
+      "montaj_dahil": true,
+      "kaynak": "EKS 2.4: Safety Sense kameralı/orijinal 25.000+ (kalibrasyon hariç)",
+      "url": "https://ankaradaotocam.com/blog/toyota-corolla-on-cam-degisimi-ve-fiyatini-etkileyen-faktorler"
+    },
+    {
+      "model": "Toyota Corolla",
+      "parca": "kaput",
+      "tip": "cikma",
+      "min": 8799,
+      "max": 10000,
+      "guven": "aralik",
+      "kaynak": "MAL 2: çıkma orijinal 2019-25",
+      "url": "https://www.otocikma.com/kaporta-karoser/kaput/toyota/corolla"
+    },
+    {
+      "model": "Toyota Corolla",
+      "parca": "on_camurluk",
+      "tip": "cikma",
+      "min": 2500,
+      "max": 2500,
+      "guven": "kesin",
+      "kaynak": "MAL 2: çıkma sağ ön 2020-22",
+      "url": "https://www.otocikma.com/ilan/2020-2022-toyota-corolla-sag-on-camurluk-ds-otomotiv-2299337"
+    },
+    {
+      "model": "Toyota Corolla",
+      "parca": "dis_ayna",
+      "tip": "cikma",
+      "min": 7000,
+      "max": 7000,
+      "guven": "kesin",
+      "kaynak": "MAL 2: çıkma orijinal ayna 2019-23",
+      "url": "https://www.otocikma.com/kaporta-karoser/komple-on/toyota/corolla"
+    },
+    {
+      "model": "Toyota Corolla",
+      "parca": "bagaj_kapagi",
+      "tip": "cikma",
+      "min": 5000,
+      "max": 6500,
+      "guven": "aralik",
+      "kaynak": "MAL 2: çıkma orijinal 2019-26",
+      "url": "https://autocikma.com.tr/oto-cikma/toyota-corolla-toyota-corolla-bagaj-kapagi-cikma-orjinal-2019-2026-11974"
+    },
+    {
+      "model": "Renault Clio",
+      "parca": "on_tampon",
+      "tip": "yan_sanayi",
+      "min": 2700,
+      "max": 6340,
+      "guven": "aralik",
+      "kaynak": "MAL 3: boyanabilir 2.700-4.000 / Clio 5.5 ithal 6.240-6.340",
+      "url": "https://www.trendyol.com/renault-clio-5-on-tampon-y-s292532"
+    },
+    {
+      "model": "Renault Clio",
+      "parca": "on_tampon",
+      "tip": "orijinal",
+      "min": 16646,
+      "max": 16646,
+      "guven": "kesin",
+      "kaynak": "MAL 3: Mais 62010M383R (65.345 TL'lik 'komple dolu' set kabuk değil, alınmadı)",
+      "url": "https://parcaekseni.com/urun/clio-5-on-tampon/"
+    },
+    {
+      "model": "Renault Clio",
+      "parca": "arka_tampon",
+      "tip": "yan_sanayi",
+      "min": 2600,
+      "max": 4000,
+      "guven": "aralik",
+      "kaynak": "MAL 3: liste aralığı (güncelliği teyitsiz)",
+      "url": "https://renaultfiyatlistesi.com/p/clio-tampon-yedek-parca-fiyat-listesi"
+    },
+    {
+      "model": "Renault Clio",
+      "parca": "kaput",
+      "tip": "yan_sanayi",
+      "min": 6500,
+      "max": 6500,
+      "guven": "kesin",
+      "kaynak": "MAL 3: 651003246R (orijinal/muadil belirtilmemiş)",
+      "url": "https://www.otoahmet.net/kategori/clio-5-yedek-parca-benzinli-kaporta?tp=4"
+    },
+    {
+      "model": "Renault Clio",
+      "parca": "stop_lambasi",
+      "tip": "orijinal",
+      "min": 7708,
+      "max": 7708,
+      "kdv_dahil": false,
+      "guven": "kesin",
+      "kaynak": "MAL 3: makyajlı dış stop Mais, 7.708,33 + KDV",
+      "url": "https://www.saglamotocikmaparca.com/clio-cikma-parca-21568/page:2"
+    },
+    {
+      "model": "Hyundai i20",
+      "parca": "on_tampon",
+      "tip": "yan_sanayi",
+      "min": 3175,
+      "max": 7390,
+      "guven": "aralik",
+      "kaynak": "MAL 4: 2021-23 Bayram 3.175-4.200; 2008-25 aralığı 7.390'a kadar",
+      "url": "https://www.hepsiburada.com/bayram-on-tampon-hyundai-i20-2021-2023-pm-HBC0000HU6JZA"
+    },
+    {
+      "model": "Hyundai i20",
+      "parca": "on_camurluk",
+      "tip": "yan_sanayi",
+      "min": 1656,
+      "max": 2520,
+      "guven": "aralik",
+      "kaynak": "MAL 4: parcasist muadil (yıl belirtilmemiş)",
+      "url": "https://www.parcasist.com/oto-yedek-parca/hyundai/i20?sayfa=6&ac="
+    },
+    {
+      "model": "Hyundai i20",
+      "parca": "on_cam",
+      "tip": "yan_sanayi",
+      "min": 2400,
+      "max": 2900,
+      "guven": "aralik",
+      "montaj_dahil": true,
+      "kaynak": "EKS 1.3: Egea/i20 ön cam değişimi",
+      "url": "https://motorluhaber.com/araba-cam-fiyatlari/"
+    },
+    {
+      "model": "Honda Civic",
+      "parca": "on_far",
+      "varyant": "led",
+      "tip": "yan_sanayi",
+      "min": 14659,
+      "max": 18486,
+      "guven": "aralik",
+      "kaynak": "MAL 5: FE1 2021-24 LED sol far",
+      "url": "https://www.akakce.com/on-far/honda-civic,7.html"
+    },
+    {
+      "model": "Volkswagen Golf",
+      "parca": "on_tampon",
+      "tip": "yan_sanayi",
+      "min": 39675,
+      "max": 39675,
+      "guven": "kesin",
+      "kaynak": "MAL 6: ithal 5H0807217AB",
+      "url": "https://www.guvenautopar.com/kategori/golf-8"
+    },
+    {
+      "model": "Volkswagen Golf",
+      "parca": "kaput",
+      "tip": "yan_sanayi",
+      "min": 19838,
+      "max": 26450,
+      "guven": "aralik",
+      "kaynak": "MAL 6: ithal 5H0823031H / G",
+      "url": "https://www.guvenautopar.com/kategori/golf-8"
+    },
+    {
+      "model": "Toyota Yaris",
+      "parca": "on_tampon",
+      "tip": "yan_sanayi",
+      "min": 10730,
+      "max": 10730,
+      "guven": "kesin",
+      "kaynak": "MAL 7: 2020-24 (marka belirsiz)",
+      "url": "https://www.ciceksepeti.com/on-tampon-toyota-yaris-2020-2024-kcm53177760"
+    },
+    {
+      "model": "Toyota Yaris",
+      "parca": "on_tampon",
+      "tip": "orijinal",
+      "min": 10758,
+      "max": 10758,
+      "guven": "kesin",
+      "kaynak": "MAL 7: orijinal 521190U946",
+      "url": "https://oguzotoyedekparca.com/urun/tampon-on-toyota-yaris-2020-orjinal-521190u946"
+    },
+    {
+      "model": "Volkswagen Passat",
+      "parca": "kaput",
+      "tip": "cikma",
+      "min": 8500,
+      "max": 8500,
+      "guven": "kesin",
+      "kaynak": "MAL 8: çıkma B8 2015-20",
+      "url": "https://www.otocikma.com/kaporta-karoser/kaput/volkswagen/passat"
+    },
+    {
+      "model": "Hyundai Tucson",
+      "parca": "on_tampon",
+      "tip": "yan_sanayi",
+      "min": 1656,
+      "max": 3504,
+      "guven": "aralik",
+      "kaynak": "MAL 9: parcasist muadil (kasa/yıl belirtilmemiş, düşük güvenilirlik)",
+      "url": "https://www.parcasist.com/oto-yedek-parca/hyundai/tucson?sayfa=6&ac="
+    },
+    {
+      "model": "Hyundai Tucson",
+      "parca": "arka_tampon",
+      "tip": "yan_sanayi",
+      "min": 2400,
+      "max": 2400,
+      "guven": "kesin",
+      "kaynak": "MAL 9: parcasist muadil (kasa/yıl belirtilmemiş)",
+      "url": "https://www.parcasist.com/oto-yedek-parca/hyundai/tucson?sayfa=6&ac="
+    },
+    {
+      "model": "Hyundai Tucson",
+      "parca": "kaput",
+      "tip": "yan_sanayi",
+      "min": 3996,
+      "max": 8712,
+      "guven": "aralik",
+      "kaynak": "MAL 9: parcasist muadil (kasa/yıl belirtilmemiş)",
+      "url": "https://www.parcasist.com/oto-yedek-parca/hyundai/tucson?sayfa=6&ac="
+    },
+    {
+      "model": "Hyundai Tucson",
+      "parca": "on_far",
+      "varyant": "halojen",
+      "tip": "yan_sanayi",
+      "min": 6000,
+      "max": 6000,
+      "guven": "kesin",
+      "kaynak": "MAL 9: 2020-23 halojen sağ 92102-N7000",
+      "url": "https://www.trendyol.com/bayiiotomotiv/tucson-2020-2023-far-tucson-on-far-sag-halojen-92102-n7000-p-841062237"
+    },
+    {
+      "model": "Hyundai Tucson",
+      "parca": "on_cam",
+      "tip": "yan_sanayi",
+      "min": 2500,
+      "max": 8000,
+      "guven": "aralik",
+      "montaj_dahil": true,
+      "kaynak": "MAL 9: karma servis aralığı, sensör ayrımı yok",
+      "url": "https://oto-cam.tr/urun/hyundai-tucson-on-cam-fiyati-ve-degisimi/"
+    },
+    {
+      "model": "Dacia Sandero",
+      "parca": "arka_tampon",
+      "tip": "yan_sanayi",
+      "min": 2039,
+      "max": 2260,
+      "guven": "aralik",
+      "kaynak": "MAL 10: 2020 Sandero arka tampon (önceki kasa)",
+      "url": "https://www.pttavm.com/arama/tampon-kaplamalari?page=5&q=2"
+    },
+    {
+      "model": "Peugeot 208",
+      "parca": "on_far",
+      "varyant": "led",
+      "tip": "yan_sanayi",
+      "min": 4851,
+      "max": 9655,
+      "guven": "aralik",
+      "kaynak": "MAL 11: 2019-22 gündüz LED 4.851 / full LED 9.655",
+      "url": "https://www.akakce.com/on-far/peugeot.html"
+    },
+    {
+      "model": "Skoda Octavia",
+      "parca": "on_far",
+      "varyant": "halojen",
+      "tip": "yan_sanayi",
+      "min": 12235,
+      "max": 12235,
+      "guven": "kesin",
+      "kaynak": "MAL 12: 2017+ halojen (önceki nesil)",
+      "url": "https://www.hepsiburada.com/skoda-oto-farlari-xc-60001304-b37996"
+    },
+    {
+      "model": "Skoda Octavia",
+      "parca": "arka_tampon",
+      "tip": "cikma",
+      "min": 5000,
+      "max": 5000,
+      "guven": "kesin",
+      "kaynak": "MAL 12: çıkma orijinal 2021-24",
+      "url": "https://www.otocikma.com/kaporta-karoser/arka-tampon/skoda/octavia"
+    }
+  ],
+  "yedek_tablo": {
+    "_aciklama": "Model-spesifik fiyat yoksa kullanılır. Grup tampon bandı gözlenen ilanlardan; diğer parçalar tampon bandına oranla TÜRETİLMİŞTİR (guven=tahmin).",
+    "tampon_bandi_yan_sanayi": {
+      "yerli": {
+        "min": 2500,
+        "max": 7500,
+        "dayanak": "Egea 2.120-8.500, i20 3.175-7.390, Clio 2.700-6.340"
+      },
+      "ithal_ekonomik": {
+        "min": 4000,
+        "max": 12000,
+        "dayanak": "Yaris 10.730, 208 ithal 5.950 (önceki kasa), i10/500 3.686-4.966 (eski kasa)"
+      },
+      "ithal_premium": {
+        "min": 18000,
+        "max": 40000,
+        "dayanak": "Golf 8 39.675, Passat R-Line set 18.000-25.000"
+      }
+    },
+    "parca_orani": {
+      "on_tampon": 1.0,
+      "arka_tampon": 0.9,
+      "kaput": 1.4,
+      "on_camurluk": 0.8,
+      "arka_camurluk": 1.8,
+      "on_kapi": 1.5,
+      "arka_kapi": 1.3,
+      "bagaj_kapagi": 1.3,
+      "tavan": 2.0,
+      "stop_lambasi": 0.6,
+      "dis_ayna": 0.5
+    },
+    "far": {
+      "_aciklama": "Far fiyatı tampondan bağımsız davranıyor (halojen/LED farkı 3-4 kat). Bu yüzden oran yerine gözlenen far fiyatlarından grup tablosu kullanılır.",
+      "yerli": {
+        "halojen": [
+          3300,
+          6000
+        ],
+        "led": [
+          12500,
+          19000
+        ],
+        "bilinmiyor": [
+          3300,
+          19000
+        ],
+        "orijinal": [
+          29850,
+          34110
+        ],
+        "dayanak": "Egea halojen 3.349-5.200, LED 12.518-19.000, Opar orijinal 29.852-34.106; Corolla 5.280-18.947"
+      },
+      "ithal_ekonomik": {
+        "halojen": [
+          4000,
+          8000
+        ],
+        "led": [
+          4850,
+          10000
+        ],
+        "bilinmiyor": [
+          4000,
+          10000
+        ],
+        "orijinal": [
+          15000,
+          30000
+        ],
+        "dayanak": "208 LED 4.851-9.655; halojen ve orijinal TAHMİN"
+      },
+      "ithal_premium": {
+        "halojen": [
+          6000,
+          12500
+        ],
+        "led": [
+          14600,
+          20000
+        ],
+        "bilinmiyor": [
+          6000,
+          20000
+        ],
+        "orijinal": [
+          31000,
+          45000
+        ],
+        "dayanak": "Tucson halojen 6.000, Octavia halojen 12.235, Civic FE LED 14.659-18.486, Civic FC5 OEM ilanı 31.003; üst sınır TAHMİN"
+      }
+    },
+    "orijinal_carpani": {
+      "_dayanak": "MAL 2D: B segmentinde (Clio, 208) ana kaporta parçalarında orijinal/muadil oranı 2,67x-3,18x. İthal premium markalarda 'yan sanayi' ilanları çoğunlukla ithal OEM kodlu parçalar olduğu için oran düşük tutuldu (TAHMİN).",
+      "yerli": {
+        "min": 2.67,
+        "max": 3.18
+      },
+      "ithal_ekonomik": {
+        "min": 2.67,
+        "max": 3.18
+      },
+      "ithal_premium": {
+        "min": 1.0,
+        "max": 1.5
+      }
+    },
+    "yas_carpani": {
+      "_dayanak": "MAL 2C: gözlemsel; resmi katsayı yok. Sadece yedek (tahmin) fiyatlara uygulanır.",
+      "0-3": 1.0,
+      "4-6": 0.8,
+      "7-10": 0.65,
+      "10+": 1.0
+    },
+    "cam": {
+      "_dayanak": "EKS 1.3 (Ağustos 2026 oto cam rehberi), montaj dahil",
+      "on_cam_esdeger": {
+        "min": 4000,
+        "max": 10000
+      },
+      "on_cam_orijinal": {
+        "min": 10000,
+        "max": 25000
+      },
+      "arka_cam": {
+        "min": 2500,
+        "max": 8000
+      },
+      "yan_cam": {
+        "min": 1000,
+        "max": 5000
+      }
+    },
+    "alt_parca": {
+      "_dayanak": "Alt parça bandı (MAL kaynak tabloları): yan sanayi tampon ızgarası 900–1.250 TL, Egea sis farı 1.049–1.619 TL; orijinal Clio davlumbaz (Mais) 4.021,83 + KDV = 4.826 TL, tampon ızgarası orijinal 9.024,58 TL. Alt parça türü eksperce teyit edilmeli.",
+      "yan_sanayi": {
+        "min": 900,
+        "max": 1620
+      },
+      "orijinal": {
+        "min": 4830,
+        "max": 9030
+      },
+      "montaj_saat": [
+        0.5,
+        1.0
+      ]
+    }
+  },
+  "iscilik": {
+    "saatlik_ucret": {
+      "esnaf": {
+        "tl": 1100,
+        "kaynak": "İSTOSEO 2026 asgari tarife"
+      },
+      "ozel": {
+        "tl": 2400,
+        "kaynak": "MAL 2A-6: mekanik ortalama saat ücreti"
+      },
+      "yetkili": {
+        "tl": 4320,
+        "kaynak": "Hyundai Türkiye Eylül 2026 tavsiyesi, içten yanmalı, KDV dahil"
+      }
+    },
+    "_servis_notu": "Boya/kaporta/PDR fiyatları atölye tekliflerinden alınmıştır; yetkili servis için güvenilir bir çarpan kaynakta yoktur (EKS 4.3 'doğrulanmalı'). Bu yüzden yetkili serviste sadece saatlik işçilik ve orijinal parça farkı uygulanır.",
+    "rotus": {
+      "min": 1000,
+      "max": 2000,
+      "kaynak": "EKS 1.3: rötuş boyası 1.000-2.000 TL"
+    },
+    "lokal_boya": {
+      "duz": [
+        2500,
+        4500
+      ],
+      "metalik": [
+        7000,
+        12000
+      ],
+      "sedefli": [
+        7000,
+        12000
+      ],
+      "kaynak": "MAL 2A-2: küçük/düz 2.500-4.500, metalik/sedefli 7.000-12.000",
+      "kural": "Lokal boya aynı parçanın panel boya aralığını aşamaz (alt ve üst sınır ayrı ayrı min alınır)"
+    },
+    "panel_boya": {
+      "_kaynak": "MAL E1 (poyrazteknik parça başı liste); tavan MAL 2A-4 (düz 11.000-13.000), tavan metalik/sedefli tahmin",
+      "_aralik_notu": "Liste tek fiyat verir; aralık = [fiyat, fiyat x 1.2] (metalikte komşu panele geçiş işçiliği payı, EKS 1.3)",
+      "tampon": {
+        "duz": 6500,
+        "metalik": 7000,
+        "sedefli": 8000
+      },
+      "camurluk": {
+        "duz": 7000,
+        "metalik": 8500,
+        "sedefli": 9500
+      },
+      "kapi": {
+        "duz": 8000,
+        "metalik": 9000,
+        "sedefli": 10500
+      },
+      "bagaj": {
+        "duz": 8000,
+        "metalik": 9000,
+        "sedefli": 10500
+      },
+      "kaput": {
+        "duz": 8500,
+        "metalik": 10000,
+        "sedefli": 11000
+      },
+      "tavan": {
+        "duz": 11000,
+        "metalik": 12500,
+        "sedefli": 14000
+      }
+    },
+    "pdr": {
+      "kucuk": [
+        500,
+        2500
+      ],
+      "orta": [
+        1500,
+        4500
+      ],
+      "buyuk": [
+        4000,
+        10000
+      ],
+      "kaynak": "MAL 2A-3: ≤3 cm / 3-8 cm / 8-10+ cm"
+    },
+    "kaporta_boya": {
+      "kucuk": [
+        1500,
+        3500
+      ],
+      "standart": [
+        4000,
+        9000
+      ],
+      "agir": [
+        15000,
+        35000
+      ],
+      "kaynak": "EKS 1.3 (fiyat.pro İstanbul 2026): küçük lokal / standart panel / derin-ağır"
+    },
+    "plastik_tamir": {
+      "min": 1500,
+      "max": 3500,
+      "kaynak": "TAHMİN: plastik kaynak/ısıtma için kaynakta TL yok; küçük lokal kaporta bandı kullanıldı, üzerine tampon boyası eklenir"
+    },
+    "cam_recine": {
+      "min": 400,
+      "max": 2500,
+      "kaynak": "EKS 1.3: ≤1 cm iz / ≤10 cm çatlak reçine onarımı"
+    }
+  },
+  "siddet": {
+    "_aciklama": "oran = hasar maskesi alanı / fotoğraf alanı. Eksper parçayı kadraja doldurduğu için ≈ hasar/parça oranı. Eşikler sezgiseldir, eksper verisiyle kalibre edilmemiştir.",
+    "hafif_max": 0.05,
+    "orta_max": 0.2,
+    "cizik_uzama_min": 4.0,
+    "cizik_doluluk_max": 0.35
+  },
+  "mevzuat": {
+    "eksper_zorunlu_tl": 40000,
+    "agir_hasar_orani": 0.6,
+    "tam_hasar_orani": 1.0,
+    "kaynak": "EKS 4.1: 2026 trafik sigortası eksper zorunluluk sınırı 40.000 TL; SEDDK 1 Temmuz 2025 genelgesi: KDV dahil onarım > rayiç %60 ağır hasar, > rayiç tam hasar"
+  },
+  "belirsizlik": {
+    "_aciklama": "Model güvenilirliği r = sinif_guvenilirligi x tespit_guveni. Aralık her iki yana (1-r) x genisletme kadar açılır.",
+    "genisletme": 0.5
+  }
+}
